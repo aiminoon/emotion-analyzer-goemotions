@@ -75,7 +75,7 @@ This project was developed as a group assignment for **WID3002 Natural Language 
 - Nur Qistina Allysha Binti Mohd Joharizal
 - Aisya Saffiyah Binti Kamarul Nizam
 - Muhammad Aiman Bin Sharuddin
-- Dennis Aimin Oon Bin Jeffrey Oon (Me)
+- Dennis Aimin Oon Bin Jeffrey Oon
 - Muhammad Imran Bin Ilias
 - Fairuz Anika Mysha
 
